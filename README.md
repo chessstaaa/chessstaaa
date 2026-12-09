@@ -8,9 +8,6 @@ I'm a **Full-Stack Web Developer** & **Data Analyst / Scientist** focused on bui
 - 📊 Experienced in exploratory data analysis (EDA), statistical modeling, and data storytelling.
 - 🚀 Open to full-time roles, freelance projects, and collaborations in web development or data analytics.
 
-# 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/chessstaa) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adabichestadarrell@gmail.com) 
-
 # 💻 Tech Stack
 
 **Programming Languages**
@@ -62,6 +59,15 @@ I'm a **Full-Stack Web Developer** & **Data Analyst / Scientist** focused on bui
   <img src="https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white" alt="Adobe After Effects" />
   <img src="https://img.shields.io/badge/ClipStudioPaint-%23CFD3D3.svg?style=for-the-badge&logo=ClipStudioPaint&logoColor=white" alt="Clip Studio Paint" />
 </p>
+
+# 🚀 Featured Projects
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[Portfolio Web](https://github.com/chessstaaa/portfolio-web)** | Personal portfolio website showcasing web development and data projects. | `Next.js`, `TypeScript`, `Tailwind CSS` |
+| **[Red Bull Racing F1 Clone](https://github.com/chessstaaa/NAMA_REPO_F1_KAMU)** | Responsive company profile website clone featuring dynamic layouts, interactive UI components, and optimized frontend performance. | `Next.js`, `React`, `Tailwind CSS`, `TypeScript` |
+
+# 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/chessstaa) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adabichestadarrell@gmail.com) 
 
 # 📊 GitHub Stats:
 <p align="left">
